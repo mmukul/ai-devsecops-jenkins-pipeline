@@ -66,13 +66,3 @@ curl -sSfL https://raw.githubusercontent.com/gitleaks/gitleaks/master/install.sh
 ```
 
 Install Trivy as per your OS package manager.
-
-## Demo Talking Points
-
-- AI apps need normal DevSecOps checks plus AI-specific prompt security tests.
-- Prompt injection, secret leakage, vulnerable AI libraries, and unsafe containers can be blocked early.
-- Jenkins can orchestrate security gates before deployment.
-
-## Suggested YouTube Title
-
-AI DevSecOps Pipeline with Jenkins | Secure AI CI/CD Demo
